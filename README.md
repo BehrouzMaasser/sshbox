@@ -1,4 +1,7 @@
 # SSHBox
+[![CI](https://github.com/BehrouzMaasser/sshbox/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BehrouzMaasser/sshbox/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.12%2B-blue)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A lightweight, cross-platform command-line application for organizing, managing, and connecting to saved SSH servers.
 
