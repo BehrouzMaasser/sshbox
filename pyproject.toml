@@ -1,0 +1,47 @@
+[project]
+name = "sshbox"
+version = "0.1.0"
+description = "A lightweight CLI for managing and connecting to saved SSH servers."
+readme = "README.md"
+requires-python = ">=3.12"
+keywords = ["ssh", "cli", "server", "connection-manager"]
+authors = [
+    { name = "Behrooz Maasser" }
+]
+dependencies = [
+    "platformdirs>=4.14.8",
+    "rich>=15.0.0",
+    "typer>=0.29.3",
+]
+
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Repository = "https://github.com/BehrouzMaasser/sshbox"
+
+[project.scripts]
+sshbox = "sshbox.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.uv.build-backend]
+source-exclude = [".DS_Store"]

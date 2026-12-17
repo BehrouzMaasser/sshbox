@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+**.py[oc]
+*.py[cod]
+wheels/
+
+.egg-info/
+
+# Virtual environments
+.venv/
+
+# Build artifacts
+build/
+dist/
+
+# Testing and code quality
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Environment configuration
+.env
+.env.*
+
+# Private SSH material
+.ssh/
+*.pem
+*.key
+
+# macOS
+.DS_Store
